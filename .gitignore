@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables (contains API keys)
+.env
+.env.local
+.env*.local
+
+# Build outputs
+.next/
+frontend/.next/
+dist/
+build/
+
+# Database
+data/
+*.db
+
+# IDE
+.DS_Store
+.cursor/
+*.swp
+*.swo
+
+# Test files with API keys
+backend/test_deepseek_api.py
+
+# OS
+Thumbs.db
+
+# Legacy PHP project (not part of this chat app)
+application/
+extend/
+public/
+todo-app/
+数据中台设计方案.md
+数据源字段映射表.md
+现有数据可用性分析.md
+live数据库使用文件清单.md
